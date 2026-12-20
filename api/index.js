@@ -15,7 +15,10 @@ export default async function handler(req, res) {
             { text: prompt },
             { inlineData: { mimeType: 'image/jpeg', data: image } }
           ]
-        }]
+        }],
+        generationConfig: {
+          thinkingConfig: { thinkingBudget: 0 }
+        }
       })
     });
     const data = await r.json();
