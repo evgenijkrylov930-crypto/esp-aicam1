@@ -2,7 +2,7 @@ export default async function handler(req, res) {
   try {
     const { image, prompt, apiKey } = req.body;
     const d = String.fromCharCode(46);
-    const url = 'https://generativelanguage' + d + 'googleapis' + d + 'com/v1beta/models/gemini-2.5-flash:generateContent';
+    const url = 'https://aiplatform' + d + 'googleapis' + d + 'com/v1/publishers/google/models/gemini-2.5-flash:generateContent';
     const r = await fetch(url, {
       method: 'POST',
       headers: {
